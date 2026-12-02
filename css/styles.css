@@ -1,0 +1,491 @@
+
+/* =========================================
+   KRISTI GRANT TRAVEL AGENCY
+   CSCI 1210 - Masters of the Web, Team 6
+   Shared Website Stylesheet
+   ========================================= */
+
+
+/* ===== GENERAL PAGE STYLING ===== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #D8D4DA;
+    color: #243958;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* ===== HEADER ===== */
+
+body > .section-heading {
+    background-color: #243958;
+    color: white;
+    text-align: center;
+    padding: 25px 20px;
+}
+
+body > .section-heading img {
+    width: 180px;
+    height: auto;
+    margin: 15px auto 0;
+}
+
+.subtitle {
+    color: #D87550;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+body > .section-heading .subtitle {
+    color: #DCA99D;
+}
+
+h1,
+h2,
+h3 {
+    color: #243958;
+}
+
+body > .section-heading h2 {
+    color: white;
+    font-size: 32px;
+    font-weight: normal;
+}
+
+
+/* ===== NAVIGATION ===== */
+
+nav {
+    background-color: #243958;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 15px;
+    border-bottom: 4px solid #D87550;
+}
+
+nav a {
+    color: white;
+    font-size: 14px;
+    padding: 10px 18px;
+    transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #829FBE;
+    color: #243958;
+    border-radius: 4px;
+}
+
+nav a:focus-visible {
+    outline: 3px solid #D87550;
+    outline-offset: 2px;
+}
+
+nav a[aria-current="page"] {
+    text-decoration: underline;
+}
+
+
+/* ===== WELCOME / INTRODUCTION SECTION ===== */
+
+.welcome {
+    background-color: white;
+    text-align: center;
+    padding: 65px 10%;
+}
+
+.welcome h1,
+.welcome h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.welcome p {
+    max-width: 800px;
+    margin: 0 auto;
+    color: #555;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* ===== SECTION HEADINGS ===== */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-size: 30px;
+    font-weight: normal;
+}
+
+
+/* ===== DESTINATIONS SECTION ===== */
+
+.destinations {
+    background-color: #D8D4DA;
+    padding: 70px 8%;
+}
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.destination-card {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(36, 57, 88, 0.12);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.destination-card h3 {
+    font-size: 21px;
+    margin: 18px 12px 8px;
+}
+
+.destination-card p {
+    color: #555;
+    font-size: 14px;
+    padding: 0 18px 20px;
+    line-height: 1.7;
+}
+
+.details {
+    padding: 15px 20px;
+    color: #555;
+}
+
+
+/* ===== SERVICES SECTION ===== */
+
+.services-section {
+    background-color: white;
+    padding: 70px 8%;
+}
+
+.services-section .section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background-color: #D8D4DA;
+    padding: 30px 25px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(36, 57, 88, 0.12);
+}
+
+.service-card h3 {
+    font-size: 21px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* ===== HOW IT WORKS SECTION ===== */
+
+.services-process {
+    background-color: #D8D4DA;
+    padding: 70px 8%;
+}
+
+.services-process .section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.process-card {
+    background-color: white;
+    padding: 30px 25px;
+    text-align: center;
+    border-radius: 8px;
+    border-bottom: 4px solid #D87550;
+}
+
+.process-card h3 {
+    font-size: 21px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.process-card p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* ===== CONTACT PAGE ===== */
+
+main .welcome {
+    padding: 45px 20px 25px;
+}
+
+main .welcome h1 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+main .welcome p {
+    line-height: 1.7;
+}
+
+.contact-panel {
+    max-width: 650px;
+    margin: 15px auto 55px;
+    padding: 32px;
+    background-color: white;
+    border-top: 5px solid #D87550;
+    border-radius: 6px;
+}
+
+.contact-panel h2 {
+    margin-bottom: 12px;
+}
+
+.contact-panel p {
+    line-height: 1.6;
+}
+
+.contact-panel label {
+    display: block;
+    font-weight: bold;
+    margin: 20px 0 8px;
+}
+
+.contact-panel input,
+.contact-panel textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #829FBE;
+    border-radius: 4px;
+    font: inherit;
+    color: #243958;
+}
+
+.contact-panel textarea {
+    resize: vertical;
+}
+
+.contact-panel input:focus,
+.contact-panel textarea:focus {
+    outline: 3px solid #D87550;
+    outline-offset: 2px;
+}
+
+.contact-panel button {
+    background-color: #243958;
+    color: white;
+    padding: 14px 24px;
+    border: 0;
+    border-radius: 4px;
+    font: inherit;
+    margin-top: 12px;
+    cursor: pointer;
+}
+
+.contact-panel button:hover {
+    background-color: #829FBE;
+    color: #243958;
+}
+
+.contact-panel button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.contact-note {
+    margin-top: 16px;
+    font-size: 14px;
+}
+
+
+/* ===== CALL TO ACTION ===== */
+
+.call-to-action {
+    background-color: #829FBE;
+    color: #243958;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.call-to-action h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.call-to-action p {
+    margin-bottom: 25px;
+    font-size: 15px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #D87550;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #243958;
+    color: white;
+}
+
+
+/* ===== FOOTER ===== */
+
+footer {
+    background-color: #243958;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer h3 {
+    color: white;
+    font-size: 18px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #D8D4DA;
+    font-size: 13px;
+}
+
+.copyright {
+    margin-top: 20px;
+    font-size: 12px;
+}
+
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+/* Tablets and smaller laptops */
+
+@media (max-width: 800px) {
+
+    .destination-grid,
+    .service-grid,
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .welcome {
+        padding: 50px 7%;
+    }
+
+    .destinations,
+    .services-section,
+    .services-process {
+        padding: 55px 6%;
+    }
+}
+
+
+/* Mobile phones */
+
+@media (max-width: 700px) {
+
+    .contact-panel {
+        margin: 15px 16px 35px;
+        padding: 22px;
+    }
+
+    main .welcome h1 {
+        font-size: 26px;
+    }
+}
+
+
+@media (max-width: 550px) {
+
+    .destination-grid,
+    .service-grid,
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    body > .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .welcome h1,
+    .welcome h2,
+    .call-to-action h2 {
+        font-size: 25px;
+    }
+
+    nav {
+        gap: 4px;
+        padding: 10px 5px;
+    }
+
+    nav a {
+        padding: 9px;
+        font-size: 12px;
+    }
+
+    .destination-card img {
+        height: 210px;
+    }
+}

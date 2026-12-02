@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | Kristi Grant Travel Agency</title>
+    <meta name="description" content="Contact Kristi Grant Travel Agency to plan your next vacation.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <!--
+        Author: [Rachel Maurer]
+        Date: 2026-12-01
+        Purpose: Phase 3 - Contact Page
+    -->
+</head>
+<body>
+    <!-- Page heading and logo -->
+    <div class="section-heading">
+        <p class="subtitle">LET'S PLAN YOUR NEXT ADVENTURE</p>
+        <h2>Contact Us</h2>
+        <img src="images/KristiGrantLogo.webp" alt="Kristi Grant Travel Agency logo">
+    </div>
+
+    <!-- Site navigation -->
+    <nav aria-label="Main navigation">
+        <a href="index.html">Index</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+
+    <main>
+        <section class="welcome">
+            <h1>Let's Plan Your Dream Vacation</h1>
+            <p>Whether you are planning a family vacation, a romantic getaway, or your next big adventure, Kristi Grant Travel Agency can help you get started.</p>
+        </section>
+
+        <!-- Travel inquiry form: connect an approved submission service before publishing. -->
+        <section class="contact-panel">
+            <h2>Get in Touch</h2>
+            <p>Tell us a little about your travel plans.</p>
+            <form id="travel-inquiry">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" autocomplete="name" required>
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+                <label for="destination">Travel Destination (optional)</label>
+                <input type="text" id="destination" name="destination">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+                <p class="contact-note">Online inquiries are not available yet.</p>
+                <button type="submit" disabled>Send Message</button>
+            </form>
+        </section>
+        <!-- Add client-approved email, phone and social links here before publication. -->
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <h3>KRISTI GRANT TRAVEL AGENCY</h3>
+        <p>Making your travel dreams a reality.</p>
+        <p class="copyright">&copy; 2026 Kristi Grant Travel Agency. All Rights Reserved.</p>
+    </footer>
+    <script src="/js/w3c.js"></script>
+</body>
+</html>
