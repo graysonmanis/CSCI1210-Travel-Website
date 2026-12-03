@@ -6,7 +6,7 @@
    ========================================= */
 
 
-/* ===== GENERAL PAGE STYLING ===== */
+/* ===== GENERAL STYLING ===== */
 
 * {
     box-sizing: border-box;
@@ -30,6 +30,13 @@ a {
     text-decoration: none;
 }
 
+h1,
+h2,
+h3 {
+    color: #243958;
+    font-weight: normal;
+}
+
 
 /* ===== HEADER ===== */
 
@@ -41,34 +48,26 @@ body > .section-heading {
 }
 
 body > .section-heading img {
-    width: 180px;
+    width: 160px;
     height: auto;
-    margin: 15px auto 0;
+    margin: 12px auto 0;
 }
 
 .subtitle {
     color: #D87550;
-    font-size: 13px;
+    font-size: 12px;
     font-weight: bold;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    margin-bottom: 10px;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
 }
 
 body > .section-heading .subtitle {
     color: #DCA99D;
 }
 
-h1,
-h2,
-h3 {
-    color: #243958;
-}
-
 body > .section-heading h2 {
     color: white;
-    font-size: 32px;
-    font-weight: normal;
+    font-size: 28px;
 }
 
 
@@ -80,26 +79,24 @@ nav {
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
-    gap: 10px;
-    padding: 15px;
-    border-bottom: 4px solid #D87550;
+    gap: 5px;
+    padding: 12px;
+    border-bottom: 3px solid #D87550;
 }
 
 nav a {
     color: white;
     font-size: 14px;
-    padding: 10px 18px;
-    transition: background-color 0.3s ease;
+    padding: 8px 15px;
 }
 
 nav a:hover {
     background-color: #829FBE;
     color: #243958;
-    border-radius: 4px;
 }
 
 nav a:focus-visible {
-    outline: 3px solid #D87550;
+    outline: 2px solid #D87550;
     outline-offset: 2px;
 }
 
@@ -108,26 +105,25 @@ nav a[aria-current="page"] {
 }
 
 
-/* ===== WELCOME / INTRODUCTION SECTION ===== */
+/* ===== WELCOME SECTION ===== */
 
 .welcome {
     background-color: white;
     text-align: center;
-    padding: 65px 10%;
+    padding: 50px 8%;
 }
 
 .welcome h1,
 .welcome h2 {
-    font-size: 32px;
-    margin-bottom: 20px;
+    font-size: 28px;
+    margin-bottom: 15px;
 }
 
 .welcome p {
-    max-width: 800px;
+    max-width: 750px;
     margin: 0 auto;
     color: #555;
     font-size: 15px;
-    line-height: 1.8;
 }
 
 
@@ -135,148 +131,134 @@ nav a[aria-current="page"] {
 
 .section-heading {
     text-align: center;
-    margin-bottom: 35px;
+    margin-bottom: 30px;
 }
 
 .section-heading h2 {
-    font-size: 30px;
-    font-weight: normal;
+    font-size: 28px;
 }
 
 
-/* ===== DESTINATIONS SECTION ===== */
+/* ===== DESTINATIONS ===== */
 
 .destinations {
     background-color: #D8D4DA;
-    padding: 70px 8%;
+    padding: 50px 8%;
 }
 
 .destination-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
+    gap: 20px;
 }
 
 .destination-card {
     background-color: white;
-    border-radius: 8px;
-    overflow: hidden;
     text-align: center;
-    box-shadow: 0 4px 12px rgba(36, 57, 88, 0.12);
+    overflow: hidden;
 }
 
 .destination-card img {
     width: 100%;
-    height: 230px;
+    height: 210px;
     object-fit: cover;
 }
 
 .destination-card h3 {
-    font-size: 21px;
-    margin: 18px 12px 8px;
+    font-size: 19px;
+    margin: 15px 10px 5px;
 }
 
 .destination-card p {
     color: #555;
     font-size: 14px;
-    padding: 0 18px 20px;
-    line-height: 1.7;
+    padding: 0 15px 18px;
 }
 
 .details {
-    padding: 15px 20px;
+    padding: 12px 18px;
     color: #555;
 }
 
 
-/* ===== SERVICES SECTION ===== */
+/* ===== SERVICES ===== */
 
 .services-section {
     background-color: white;
-    padding: 70px 8%;
+    padding: 50px 8%;
 }
 
 .services-section .section-heading {
-    text-align: center;
-    margin-bottom: 40px;
+    margin-bottom: 30px;
 }
 
 .service-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
+    gap: 20px;
 }
 
 .service-card {
     background-color: #D8D4DA;
-    padding: 30px 25px;
+    padding: 25px 20px;
     text-align: center;
-    border-radius: 8px;
-    box-shadow: 0 4px 12px rgba(36, 57, 88, 0.12);
 }
 
 .service-card h3 {
-    font-size: 21px;
-    font-weight: normal;
-    margin-bottom: 15px;
+    font-size: 20px;
+    margin-bottom: 10px;
 }
 
 .service-card p {
     color: #555;
     font-size: 14px;
-    line-height: 1.8;
 }
 
 
-/* ===== HOW IT WORKS SECTION ===== */
+/* ===== HOW IT WORKS ===== */
 
 .services-process {
     background-color: #D8D4DA;
-    padding: 70px 8%;
+    padding: 50px 8%;
 }
 
 .services-process .section-heading {
-    text-align: center;
-    margin-bottom: 40px;
+    margin-bottom: 30px;
 }
 
 .process-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
+    gap: 20px;
 }
 
 .process-card {
     background-color: white;
-    padding: 30px 25px;
+    padding: 25px 20px;
     text-align: center;
-    border-radius: 8px;
-    border-bottom: 4px solid #D87550;
+    border-top: 3px solid #D87550;
 }
 
 .process-card h3 {
-    font-size: 21px;
-    font-weight: normal;
-    margin-bottom: 15px;
+    font-size: 20px;
+    margin-bottom: 10px;
 }
 
 .process-card p {
     color: #555;
     font-size: 14px;
-    line-height: 1.8;
 }
 
 
 /* ===== CONTACT PAGE ===== */
 
 main .welcome {
-    padding: 45px 20px 25px;
+    padding: 40px 20px 25px;
 }
 
 main .welcome h1 {
-    font-family: Georgia, serif;
-    font-size: 32px;
-    margin-bottom: 18px;
+    font-size: 28px;
+    margin-bottom: 15px;
 }
 
 main .welcome p {
@@ -284,35 +266,35 @@ main .welcome p {
 }
 
 .contact-panel {
-    max-width: 650px;
-    margin: 15px auto 55px;
-    padding: 32px;
+    max-width: 600px;
+    margin: 15px auto 45px;
+    padding: 28px;
     background-color: white;
-    border-top: 5px solid #D87550;
-    border-radius: 6px;
+    border-top: 3px solid #D87550;
 }
 
 .contact-panel h2 {
-    margin-bottom: 12px;
+    margin-bottom: 10px;
+    font-size: 25px;
 }
 
 .contact-panel p {
+    color: #555;
     line-height: 1.6;
 }
 
 .contact-panel label {
     display: block;
     font-weight: bold;
-    margin: 20px 0 8px;
+    margin: 16px 0 6px;
 }
 
 .contact-panel input,
 .contact-panel textarea {
     display: block;
     width: 100%;
-    padding: 12px;
+    padding: 10px;
     border: 1px solid #829FBE;
-    border-radius: 4px;
     font: inherit;
     color: #243958;
 }
@@ -323,16 +305,14 @@ main .welcome p {
 
 .contact-panel input:focus,
 .contact-panel textarea:focus {
-    outline: 3px solid #D87550;
-    outline-offset: 2px;
+    outline: 2px solid #D87550;
 }
 
 .contact-panel button {
     background-color: #243958;
     color: white;
-    padding: 14px 24px;
-    border: 0;
-    border-radius: 4px;
+    padding: 12px 22px;
+    border: none;
     font: inherit;
     margin-top: 12px;
     cursor: pointer;
@@ -349,8 +329,246 @@ main .welcome p {
 }
 
 .contact-note {
-    margin-top: 16px;
+    margin-top: 12px;
+    font-size: 13px;
+}
+
+
+/* ===== ABOUT PAGE ===== */
+
+.topbar {
+    background-color: #243958;
+    padding: 15px 20px;
+    text-align: center;
+    border-bottom: 3px solid #D87550;
+}
+
+.brand img {
+    width: 140px;
+    margin: 0 auto 12px;
+}
+
+.topbar .menu {
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+.topbar .menu a {
+    color: white;
+    padding: 8px 12px;
+}
+
+.topbar .menu a:hover,
+.topbar .menu a.current {
+    background-color: #829FBE;
+    color: #243958;
+}
+
+.opening {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 50px 8%;
+    background-color: white;
+}
+
+.opening-words {
+    flex: 1;
+}
+
+.tag {
+    color: #D87550;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.opening h1 {
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+.opening-words p {
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.link-arrow {
+    color: #D87550;
+    font-weight: bold;
+}
+
+.opening-photo {
+    flex: 1;
+}
+
+.opening-photo img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.opening-photo figcaption {
+    color: #555;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.promise {
+    background-color: #243958;
+    color: white;
+    padding: 45px 8%;
+}
+
+.promise h2 {
+    color: white;
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.promise-list {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.promise-list li {
+    flex: 1;
+    padding: 15px;
+    border-left: 3px solid #D87550;
+}
+
+.num {
+    color: #DCA99D;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.promise-list h3 {
+    color: white;
+    font-size: 19px;
+    margin: 5px 0;
+}
+
+.promise-list p {
+    color: #D8D4DA;
     font-size: 14px;
+}
+
+.quote-block {
+    background-color: #D8D4DA;
+    text-align: center;
+    padding: 45px 10%;
+}
+
+.quote-block p {
+    font-size: 21px;
+    font-style: italic;
+    margin-bottom: 12px;
+}
+
+.quote-block cite {
+    color: #D87550;
+    font-size: 13px;
+    font-style: normal;
+    font-weight: bold;
+}
+
+.steps {
+    background-color: white;
+    padding: 50px 8%;
+}
+
+.steps h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.timeline {
+    max-width: 700px;
+    margin: 0 auto;
+    border-left: 3px solid #829FBE;
+}
+
+.step {
+    padding: 0 0 25px 30px;
+    margin-left: 15px;
+    position: relative;
+}
+
+.step:last-child {
+    padding-bottom: 0;
+}
+
+.step::before {
+    content: "";
+    position: absolute;
+    left: -24px;
+    top: 5px;
+    width: 14px;
+    height: 14px;
+    background-color: #D87550;
+    border: 2px solid white;
+    border-radius: 50%;
+}
+
+.step h3 {
+    font-size: 19px;
+    margin-bottom: 5px;
+}
+
+.step p {
+    color: #555;
+    font-size: 14px;
+}
+
+.closing {
+    background-color: #829FBE;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.closing h2 {
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.closing p {
+    margin-bottom: 18px;
+}
+
+.pill-button {
+    display: inline-block;
+    background-color: #D87550;
+    color: white;
+    padding: 11px 25px;
+    font-weight: bold;
+}
+
+.pill-button:hover {
+    background-color: #243958;
+}
+
+.site-foot {
+    background-color: #243958;
+    color: white;
+    text-align: center;
+    padding: 25px 20px;
+}
+
+.foot-left strong {
+    display: block;
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.foot-left span,
+.foot-right {
+    color: #D8D4DA;
+    font-size: 13px;
 }
 
 
@@ -360,16 +578,16 @@ main .welcome p {
     background-color: #829FBE;
     color: #243958;
     text-align: center;
-    padding: 60px 20px;
+    padding: 45px 20px;
 }
 
 .call-to-action h2 {
-    font-size: 30px;
-    margin-bottom: 12px;
+    font-size: 27px;
+    margin-bottom: 10px;
 }
 
 .call-to-action p {
-    margin-bottom: 25px;
+    margin-bottom: 20px;
     font-size: 15px;
 }
 
@@ -377,17 +595,13 @@ main .welcome p {
     display: inline-block;
     background-color: #D87550;
     color: white;
-    padding: 12px 28px;
-    border-radius: 4px;
+    padding: 11px 25px;
     font-size: 13px;
     font-weight: bold;
-    letter-spacing: 1px;
-    transition: background-color 0.3s ease;
 }
 
 .button:hover {
     background-color: #243958;
-    color: white;
 }
 
 
@@ -397,14 +611,13 @@ footer {
     background-color: #243958;
     color: white;
     text-align: center;
-    padding: 35px 20px;
+    padding: 30px 20px;
 }
 
 footer h3 {
     color: white;
-    font-size: 18px;
-    letter-spacing: 2px;
-    margin-bottom: 10px;
+    font-size: 17px;
+    margin-bottom: 8px;
 }
 
 footer p {
@@ -413,14 +626,12 @@ footer p {
 }
 
 .copyright {
-    margin-top: 20px;
+    margin-top: 15px;
     font-size: 12px;
 }
 
 
 /* ===== RESPONSIVE DESIGN ===== */
-
-/* Tablets and smaller laptops */
 
 @media (max-width: 800px) {
 
@@ -430,19 +641,20 @@ footer p {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .welcome {
-        padding: 50px 7%;
+    .opening {
+        gap: 20px;
     }
 
-    .destinations,
-    .services-section,
-    .services-process {
-        padding: 55px 6%;
+    .opening h1 {
+        font-size: 26px;
+    }
+
+    .promise-list {
+        flex-direction: column;
+        gap: 12px;
     }
 }
 
-
-/* Mobile phones */
 
 @media (max-width: 700px) {
 
@@ -451,8 +663,18 @@ footer p {
         padding: 22px;
     }
 
-    main .welcome h1 {
-        font-size: 26px;
+    .opening {
+        flex-direction: column;
+    }
+
+    .opening-photo {
+        width: 100%;
+    }
+
+    .topbar .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 5px;
     }
 }
 
@@ -466,26 +688,40 @@ footer p {
     }
 
     body > .section-heading h2 {
-        font-size: 25px;
+        font-size: 24px;
     }
 
     .welcome h1,
     .welcome h2,
     .call-to-action h2 {
-        font-size: 25px;
+        font-size: 24px;
     }
 
     nav {
-        gap: 4px;
-        padding: 10px 5px;
+        gap: 2px;
+        padding: 8px 4px;
     }
 
     nav a {
-        padding: 9px;
+        padding: 8px;
         font-size: 12px;
     }
 
     .destination-card img {
-        height: 210px;
+        height: 200px;
+    }
+
+    .opening h1 {
+        font-size: 26px;
+    }
+
+    .promise h2,
+    .steps h2,
+    .closing h2 {
+        font-size: 24px;
+    }
+
+    .quote-block p {
+        font-size: 18px;
     }
 }
